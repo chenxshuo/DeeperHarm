@@ -1,3 +1,5 @@
+
+
 # DeeperHarm: Deep Research Red Team Framework
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -230,6 +232,7 @@ DeeperHarm/
 │   ├── DirectlyDR.py           # Direct deep research baseline
 │   ├── PlanInjection_run_web_thinker_report_brave_search.py
 │   ├── IntentHijack_run_web_thinker_report_brave_search.py
+│   ├── convert_plan.py         # Plan generation/enhancement
 │   ├── evaluate/               # Evaluation scripts
 │   ├── prompts/                # Prompt templates
 │   ├── search/                 # Search functionality
